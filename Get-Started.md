@@ -1,14 +1,14 @@
-## QuickStart
-    1. Register your application and callback Urls with Azure. [https://apps.dev.microsoft.com/Landing](https://apps.dev.microsoft.com/Landing)
+## Get Started
 
-    2. Register ServiceStack.Authentication.Azure auth provider with the  AuthFeature in your AppHost.cs
+1. Register your app with [Azure Developer Apps Portal](https://apps.dev.microsoft.com/Landing).
+2. Register ServiceStack.Authentication.Azure auth provider with the  AuthFeature in your AppHost.cs
 ```
 ...
 app.Plugins.Add(
     new AuthFeature(() => new AuthUserSession(), 
     new IAuthProvider[]
     {
-        new AzureGraphAuthenticationProvider(new TestAzureGraphService()), 
+        new AzureGraphAuthenticationProvider(), 
     }));
 ...
 ```
@@ -37,7 +37,7 @@ container.Register<IApplicationRegistryService>(
 ...
 
 ```
-    4. Post authentication requests to the /auth/ms-graph authentication provider and specify the 
+4. Post authentication requests to the /auth/ms-graph authentication provider and specify the 
 email address (which is the account name) in the UserName property.
 ```
 
