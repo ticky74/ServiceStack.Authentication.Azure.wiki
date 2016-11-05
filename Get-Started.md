@@ -1,9 +1,8 @@
 ## QuickStart
-    1. Register your application and callback Urls with Azure. [https://apps.dev.microsoft.com/Landing](https://apps.dev.microsoft.com/Landing)   
+    1. Register your application and callback Urls with Azure. [https://apps.dev.microsoft.com/Landing](https://apps.dev.microsoft.com/Landing)
+
     2. Register ServiceStack.Authentication.Azure auth provider with the  AuthFeature in your AppHost.cs
-
 ```
-
 ...
 app.Plugins.Add(
     new AuthFeature(() => new AuthUserSession(), 
@@ -12,7 +11,6 @@ app.Plugins.Add(
         new AzureGraphAuthenticationProvider(new TestAzureGraphService()), 
     }));
 ...
-
 ```
     3. Register an AzureRegistryService with your di container
         a) Single-Tenant
