@@ -2,6 +2,7 @@
     1. Register your application and callback Urls with Azure. [https://apps.dev.microsoft.com/Landing](https://apps.dev.microsoft.com/Landing)   
     2. Register ServiceStack.Authentication.Azure auth provider with the 
 AuthFeature in your AppHost.cs
+
 ```
 
 ...
