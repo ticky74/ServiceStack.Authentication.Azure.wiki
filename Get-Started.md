@@ -51,7 +51,3 @@ var auth = new Authenticate {
 ```
 
 That's all!
-
-## Other Options
-
-1. [Custom Login Experience](https://github.com/ticky74/ServiceStack.Authentication.Azure/wiki/Customize-Login-Experience)
