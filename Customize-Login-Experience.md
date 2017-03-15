@@ -42,3 +42,5 @@ Plugins.Add(new AuthFeature(() => new AuthUserSession(),
     })
  ...
 ```
+
+Any issues or feedback please let me know.
